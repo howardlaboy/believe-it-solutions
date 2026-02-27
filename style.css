@@ -1,0 +1,211 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background-color: #000;
+    color: #e5e5e5;
+    background-image: radial-gradient(circle at 20% 20%, #062b21 0%, transparent 25%),
+                      radial-gradient(circle at 80% 80%, #062b21 0%, transparent 25%);
+    background-repeat: no-repeat;
+}
+
+/* Navigation */
+header {
+    background: #061f18;
+    padding: 20px 8%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+header h1 {
+    color: #00ff99;
+    font-size: 24px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #00ff99;
+}
+
+/* Hero Section */
+.hero {
+    height: 85vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: linear-gradient(to bottom right, #000000, #062b21);
+    padding: 0 10%;
+    
+}
+
+.hero h2 {
+    font-size: 48px;
+    color: #00ff99;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    background: #00ff99;
+    color: black;
+    padding: 12px 25px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #0b3d2e;
+    color: white;
+}
+
+/* Sections */
+.section {
+    padding: 70px 8%;
+}
+
+.section h2 {
+    text-align: center;
+    color: #00ff99;
+    margin-bottom: 40px;
+    font-size: 32px;
+}
+
+/* Cards */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: #111;
+    padding: 25px;
+    border-radius: 10px;
+    border: 1px solid #0b3d2e;
+    transition: 0.4s ease;
+    box-shadow: 0 0 0 transparent;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    border-color: #00ff99;
+    box-shadow: 0 0 15px rgba(0, 255, 153, 0.4);
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: #00ff99;
+}
+
+.card h3 {
+    color: #00ff99;
+    margin-bottom: 15px;
+}
+
+/* Contact Form */
+form input, form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    background: #111;
+    border: 1px solid #0b3d2e;
+    color: white;
+}
+
+form button {
+    background: #00ff99;
+    border: none;
+    padding: 12px 25px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+form button:hover {
+    background: #0b3d2e;
+    color: white;
+}
+
+/* Footer */
+footer {
+    background: #061f18;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .hero h2 {
+        font-size: 32px;
+    }
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-container img {
+    height: 150px;
+}
+
+nav a {
+    position: relative;
+}
+
+nav a::after {
+    content: "";
+    width: 0%;
+    height: 2px;
+    background: #00ff99;
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    transition: 0.3s;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+.card {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 0.6s ease;
+}
+
+.card.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+.card h3 i {
+    color: #00ff99;
+    margin-right: 10px;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
